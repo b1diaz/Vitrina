@@ -1,10 +1,11 @@
 :root {
   --color-primario: #4f46e5;
-  --color-primario-suave: #eef0ff --color-acento: #ff6b3d;
+  --color-primario-suave: #eef0ff;
+  --color-acento: #ff6b3d;
   --color-exito: #12805c;
   --color-error: #b42318;
   --color-texto: #1b1f2a;
-  --color-texto: -suave #667085;
+  --color-texto-suave: #667085;
   --color-borde: #e4e7ec;
   --color-fondo: #f5f6fa;
   --radio: 12px;
