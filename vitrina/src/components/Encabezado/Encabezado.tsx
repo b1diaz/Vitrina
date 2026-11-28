@@ -11,10 +11,14 @@ export function Encabezado(){
                     <div className={estilos.nombre}> Vitrina</div>
             </div>
 
-            <div className={estilos.contenedor_buscador}>
-             <span>🔍</span>
-             <div>Buscar productos, marcas y mas ..</div>
-            </div>
+            <label className={estilos.contenedor_buscador}>
+             <span aria-hidden="true">🔍</span>
+             <input
+                type="search"
+                className={estilos.input_buscador}
+                placeholder="Buscar productos, marcas y mas .."
+             />
+            </label>
             <div className={estilos.contenedor_registro}>
                 <div>🛒 <span className={estilos.bagde}>0</span></div>
                 <div className={estilos.ingresar}>
