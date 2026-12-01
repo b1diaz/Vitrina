@@ -1,0 +1,37 @@
+.barra {
+  display: flex;
+  gap: 10px;
+  margin: 10px 20px;
+  padding: 4px 2px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.categoria {
+  flex: none;
+  padding: 8px 18px;
+  border: 1px solid var(--color-borde);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--color-texto-suave);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+
+  &:hover {
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+  }
+
+  &.activa {
+    background: var(--color-primario);
+    border-color: var(--color-primario);
+    color: #fff;
+  }
+}
