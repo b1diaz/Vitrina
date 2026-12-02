@@ -1,0 +1,84 @@
+.tarjeta {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.foto {
+  display: grid;
+  place-items: center;
+  height: 130px;
+  font-size: 64px;
+}
+
+.descuento {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--color-acento);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cuerpo {
+  padding: 12px;
+}
+
+.cuerpo p {
+  margin: 2px 0;
+}
+
+.titulo {
+  min-height: 40px;
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.estrellas {
+  color: #f5a524;
+  font-size: 13px;
+}
+
+.estrellas span {
+  color: var(--color-texto-suave);
+}
+
+.anterior {
+  min-height: 18px;
+  color: #98a2b3;
+  font-size: 13px;
+  text-decoration: line-through;
+}
+
+.precio {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.gratis {
+  color: var(--color-exito);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.envio {
+  color: var(--color-texto-suave);
+  font-size: 13px;
+}
+
+.agregar {
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-primario);
+  color: #fff;
+  font-weight: 700;
+}
